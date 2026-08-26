@@ -1,0 +1,11 @@
+portal,origin,destination,travel_date,airline,price_inr,extraction_method
+easemytrip,DEL,BOM,15/09/2026,Unknown,43131,dom_regex
+easemytrip,DEL,BOM,15/09/2026,Unknown,43030,dom_regex
+easemytrip,DEL,BOM,15/09/2026,Unknown,2000,dom_regex
+easemytrip,DEL,BOM,15/09/2026,IndiGo,2026,dom_regex
+easemytrip,DEL,BOM,15/09/2026,IndiGo,5500,dom_regex
+easemytrip,DEL,BOM,15/09/2026,IndiGo,8523,dom_regex
+easemytrip,DEL,BOM,15/09/2026,IndiGo,6163,dom_regex
+easemytrip,DEL,BOM,15/09/2026,IndiGo,7787,dom_regex
+easemytrip,DEL,BOM,15/09/2026,IndiGo,6166,dom_regex
+easemytrip,DEL,BOM,15/09/2026,IndiGo,4279,dom_regex
